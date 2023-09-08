@@ -1,1 +1,1 @@
-Welcome to the Minecraft-Fabric-Mod-Tutorial wiki!
+마인크래프트 Fabric 모드 튜토리얼 홈 페이지이다.
