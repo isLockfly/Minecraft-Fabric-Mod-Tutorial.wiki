@@ -12,7 +12,7 @@ Fabirc 모딩 개발을 위한 목차
 
 <ul>
     <li>
-        Item
+        아이템(Items)
     </li>
 </ul>
 
