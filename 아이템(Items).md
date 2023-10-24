@@ -36,5 +36,5 @@ public class ModItems {
     }
 }
 ```
-* 
+* 각자 아이템에 다른 아이템 그룹을 넣고 싶다면 
 
