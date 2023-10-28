@@ -82,4 +82,11 @@ public class ModBlocks {
 
 모든 루트 테이블 경우를 알려주긴 힘들기 때문에 다음 3가지 방법을 참조하는 것이 좋다.
 1. [마인크래프트 팬덤](minecraft.fandom.com/wiki/Loot_table)
+2. [루트 테이블 생성기](misode.github.io/loot-table/)
+3. 라이브러리의 Yarn 참조
+
+## 블럭 태그 만들기
+태그란 블럭 아이템 모음 또는 비슷한 목적을 가진 다른 것들의 모음. 우리의 경우 곡괭이, 도끼, 삽, 괭이로 채굴 할 수 있는지 여부를 결정하는 채굴 가능한 태그에 블록을 추가해야 한다.
+
+ 어떻게 만들어야 하냐면 `data`폴더에서 **`minecraft`**폴더를 만들고 그 안에 `tags`그 안에  그 안에`blocks` 그 안에`mineable`폴더를 만든다. 그리고 `mineable`폴더 안에 총 4개의 json 파일을 만든다. `axe.json`, `hoe.json`, `pickaxe.json`, `shovel.json`이다. 또한 `blocks`에 `needs_stone_tool.json`, `needs_iron_tool.json`, `needs_diamond_tool.json`을 만든다. 다시 `data`폴더로 돌아가서, `data`폴더에서 `fabric`폴더를 만들고 그 안에 `tags`폴더를 만들고 그 안에 `blocks`폴더를 만들고 그 안에 `needs_tool_level_4.json`파일을 만들면 된다.
 
