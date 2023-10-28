@@ -4,7 +4,7 @@
 기본 블럭이란 무엇일까? 한마디로 다이아몬드 블럭과 같은 정육면체로 이루어졌으며 텍스쳐 형태로 입혀진 것을 말한다.
 
 ## 기본 블럭 등록하기&만들기
-기본 블럭을 등록하고 만들어 보자. 다음 코드는 `block`의 `ModBlocks`클래스에 들어갈 내용이다.
+기본 블럭과 블럭 아이템을 등록하고 만들어 보자. 다음 코드는 `block`의 `ModBlocks`클래스에 들어갈 내용이다.
 
 ```java
 public class ModBlocks {
@@ -31,4 +31,45 @@ public class ModBlocks {
 ```
 
 * 블럭의 속성을 다르게 설정하고 싶다면 `FabricBlockSettings`의 속성들을 바꾸면 된다.
-* 
+* 블럭 아이템을 아이템 그룹에 넣고 싶다면 어떻게 할까? 바닐라 아이템 그룹에 넣고 싶다면 아이템 그룹 이벤트를 참조하여 넣으면 된다. 만일 사용자 지정 아이템 그룹에 넣고 싶다면 자신이 만든 아이템 그룹 클래스에 `entries.add()`코드를 사용하면 된다.
+
+다음으로, 메인 클래스의 init메서드에 `registerModBlocks()`메서드를 추가하면 된다.
+
+## 블록 모델&텍스쳐 추가하기
+ 블럭의 모델과 텍스쳐를 추가하려면 다음과 같은 과정을 따르면 된다.
+
+1. 블럭의 효과를 추가한다. 기본 블럭에는 따로 블럭 효과가 없으므로 `""`을 사용하면 된다. 경로는 `assets.modid.blockstates`이다.
+```json
+{
+  "variants": {
+    "": {
+      "model": "modid:block/blockid"
+    }
+  }
+}
+```
+
+2. 블럭 모델을 추가한다. 기본 블럭이므로 따로 모델을 추가할 필요는 없다. 경로는 `assets.modid.models.block`이다.
+```json
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "modid:block/blockid"
+  }
+}
+```
+여기서 `cube_all`이라는 말은 모든 블럭의 면이 한 텍스쳐로 만들어졌다는 뜻이다.
+
+3. 블럭의 이름을 만든다. 경로는 `assets.modid.lang.en_us.json`이다.
+```json
+"block.modid.blockid" : "Block"
+```
+
+4. 블럭 아이템의 모델을 설정한다. 블럭 아이템이 무엇인가? 블럭 아이템이란 아이템으로 존재하는 블럭을 말하는 것이다. 경로는 `models.item`이다.
+```json
+{
+  "parent": "modid:block/blockid"
+}
+```
+
+5. 텍스쳐을 `textures.block`경로에 넣는다. 
