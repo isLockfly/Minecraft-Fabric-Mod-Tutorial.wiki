@@ -73,3 +73,13 @@ public class ModBlocks {
 ```
 
 5. 텍스쳐을 `textures.block`경로에 넣는다. 
+
+# 루트 테이블 만들기
+루트 테이블 이란 무엇일까? 블럭이 파괴되었을 때 아이템의 형태로 남기는 것을 말한다.
+
+## 루트 테이블 만들기
+ `data/모드ID`에서 새로운 폴더 `loot_tables`폴더와 하위 폴더인 `blocks`를 만든다. 그리고 `blocks`안에 `아이템ID.json`파일을 만든다. 해당 json파일에는 어떤 내용을 넣어야 할까?
+
+모든 루트 테이블 경우를 알려주긴 힘들기 때문에 다음 3가지 방법을 참조하는 것이 좋다.
+1. [마인크래프트 팬덤](minecraft.fandom.com/wiki/Loot_table)
+
