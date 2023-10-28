@@ -83,3 +83,17 @@ public static final ItemGroup ITEM_GROUP = Registry.register(Registries.ITEM_GRO
 ```json
 "itemgroup.item_group": "Item Group"
 ```
+
+# 아이템 레시피 만들기
+흔히 말하는 '제작'을 말하는 것이다. 제작법을 레시피를 라고 한다.
+
+## 레시피 만들기
+ `resources`폴더에서 `data`폴더를 만들고 그 안에 `data/모드ID/recipes/이름.json`형식의 폴더와 파일을 만든다. 여기서 `이름.json`의 '이름'은 아무거나 해도 문제 없다. 다만 보다 'diamond_block'이나 'diamond_block_from_diamond'와 같은 직관적인 형식을 쓰는 것이 좋다.
+ 
+ 그렇다면 그 json파일 코드는 어떻게 짤까? 가장 좋은 방법은 yarn을 참고하는 것이다. yarn에서 minecraft가 만든 여러 레시피들을 참초하여 자기가 원하는 레시피를 만드는 것이 좋다는 것이다.
+
+tip: 
+* **category** 는 레시피의 종류를 뜻한다.
+
+
+  
